@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-06 13:54",
+ "updated": "2026-12-06 22:05",
  "items": [
-  {
-   "id": 11106713731,
-   "title": "Zara Fell-Clutch Schwarz mit goldenem Griff / LR157",
-   "brand": "Zara",
-   "size": "",
-   "price": "33,00 €",
-   "img": "https://images1.vinted.net/t/06_024cd_H7WjoYjyCNmimGJa8PQ2rgB1/310x430/4f3d49e1.jpeg?s=3aeb200849934e3cc42c1d807ab25ebd2bad2c9b",
-   "img2": "https://images1.vinted.net/t/06_01fbd_HPSki5pkWbgc9n2iJGrhMAYK/310x430/f372fedc.jpeg?s=3847b627a9171b65963207a6173a8a3f30178174",
-   "color": "#1E1E1E",
-   "cond": "Sehr gut",
-   "favs": 6,
-   "url": "https://www.vinted.de/items/11106713731-zara-fell-clutch-schwarz-mit-goldenem-griff-lr157"
-  },
   {
    "id": 11106698974,
    "title": "MAX&Co. Strickjacke Cardigan Gr. XS / JS152",
@@ -24,7 +11,7 @@
    "img2": "https://images1.vinted.net/t/01_01da3_7ugkjxuBVAQjnRdVCXFq15q4/310x430/41334882.jpeg?s=d413722bcefe166b2de5021d64afab6dc89c4cec",
    "color": "#413C35",
    "cond": "Sehr gut",
-   "favs": 4,
+   "favs": 8,
    "url": "https://www.vinted.de/items/11106698974-maxco-strickjacke-cardigan-gr-xs-js152"
   },
   {
@@ -37,7 +24,7 @@
    "img2": "https://images1.vinted.net/t/01_00b0b_1F7jQGRCPVzFLPVsX8fhrTk6/310x430/d685a9ae.jpeg?s=6b5d9fa93dc15ade9ff28aa5a5badba0c2b60fbb",
    "color": "#62605F",
    "cond": "Sehr gut",
-   "favs": 0,
+   "favs": 1,
    "url": "https://www.vinted.de/items/11106593351-berenice-blazer-jacquardjacke-mit-geometrischem-muster-schwarzcreme-gr-38-ll25"
   },
   {
@@ -50,7 +37,7 @@
    "img2": "https://images1.vinted.net/t/06_02622_kvvSgQGNgKnoCKtyzXbk1Tiy/310x430/613669b1.jpeg?s=fea08c28772167c65092754de22e278f86c29006",
    "color": "#171618",
    "cond": "Sehr gut",
-   "favs": 0,
+   "favs": 2,
    "url": "https://www.vinted.de/items/11106365312-emporio-armani-etuikleid-winterkleid-mit-drapierung-schwarz-gr-38-ll25"
   },
   {
@@ -63,8 +50,21 @@
    "img2": "https://images1.vinted.net/t/05_00d0a_Bd9JSFZyPFTWwyLR3nuqHuTu/310x430/22a44b85.jpeg?s=46c7dd960c27ba036afde476b0425f78195cbd2a",
    "color": "#202FA0",
    "cond": "Sehr gut",
-   "favs": 1,
+   "favs": 2,
    "url": "https://www.vinted.de/items/11106319851-marc-cain-wickelbluse-konigsblau-gr-sm-ll18"
+  },
+  {
+   "id": 11106280423,
+   "title": "Munthe Midirock mit abstraktem Muster Schwarz/Bunt Gr. 38 / LL21",
+   "brand": "MUNTHE",
+   "size": "M / 38 / 10",
+   "price": "79,00 €",
+   "img": "https://images1.vinted.net/t/02_01110_6CHbsi1pujq5AV64xQcJfzEg/310x430/314e7207.jpeg?s=63bc0c1552ad75e02c6a82b466da3d63fe24e9b3",
+   "img2": "https://images1.vinted.net/t/05_00d98_mWQfLhmeTtmf6LEMuChxd6BF/310x430/931b1424.jpeg?s=f5fe3d8a2a4c260a66277e17fe40f33fcb556453",
+   "color": "#3A3B3E",
+   "cond": "Sehr gut",
+   "favs": 3,
+   "url": "https://www.vinted.de/items/11106280423-munthe-midirock-mit-abstraktem-muster-schwarzbunt-gr-38-ll21"
   },
   {
    "id": 11106209223,
@@ -76,7 +76,7 @@
    "img2": "https://images1.vinted.net/t/03_01c27_kS69aSKRRMruF7iRdDyfyb3n/310x430/39b2ec37.jpeg?s=0b148e677ea998456a0f09f2b3b33a008f98424f",
    "color": "#2B4E87",
    "cond": "Sehr gut",
-   "favs": 0,
+   "favs": 1,
    "url": "https://www.vinted.de/items/11106209223-boden-viskosebluse-blau-gr-36-ll16"
   },
   {
@@ -89,8 +89,21 @@
    "img2": "https://images1.vinted.net/t/03_01150_upXh7Szf4Ayp1PwAdR1ecvwW/310x430/80227217.jpeg?s=838ca9ea6900fcdfcb732977ac9dfe632937592b",
    "color": "#744952",
    "cond": "Sehr gut",
-   "favs": 0,
+   "favs": 1,
    "url": "https://www.vinted.de/items/11106086768-dorothee-schumacher-bluse-seidenbluse-mit-blumenmuster-rotschwarz-gr-36-ll19"
+  },
+  {
+   "id": 11106037090,
+   "title": "Monica Beard Bluse mit Blumenmuster Bunt Gr. S/M / LL21",
+   "brand": "Veronica Beard",
+   "size": "M / 38 / 10",
+   "price": "69,00 €",
+   "img": "https://images1.vinted.net/t/06_01430_fJGyST7o5UQwV9R9ejFq4Zz7/310x430/3dd660da.jpeg?s=e3408e1b4047909b837fe212f85f077c3936024f",
+   "img2": "https://images1.vinted.net/t/06_00b4b_r97dd4rYHbpHUCTf8WPRNpnH/310x430/ed0af9f0.jpeg?s=898a907dbe103706f01f85310f23ab7025f5fb05",
+   "color": "#988B82",
+   "cond": "Sehr gut",
+   "favs": 1,
+   "url": "https://www.vinted.de/items/11106037090-monica-beard-bluse-mit-blumenmuster-bunt-gr-sm-ll21"
   },
   {
    "id": 11105990526,
@@ -102,7 +115,7 @@
    "img2": "https://images1.vinted.net/t/03_002dc_NshwdL5q7VL91goPagL5zoHp/310x430/54b22359.jpeg?s=85c7d753b81f0418fc1d053cdb6ac8b1e61a56a7",
    "color": "#424244",
    "cond": "Sehr gut",
-   "favs": 0,
+   "favs": 1,
    "url": "https://www.vinted.de/items/11105990526-etro-milano-blazer-tweedjacke-schwarzweiss-gr-36-ll17"
   },
   {
@@ -141,7 +154,7 @@
    "img2": "https://images1.vinted.net/t/03_01eb4_wXUPVumsx8rybGFk66v66dNB/310x430/05f61b85.jpeg?s=e680571ac0643a745c4223f16a72c846ff0c023e",
    "color": "#88623C",
    "cond": "Sehr gut",
-   "favs": 9,
+   "favs": 11,
    "url": "https://www.vinted.de/items/11105721228-michael-kors-tweedjacke-mit-pailletten-silvesteroutfit-goldbraun-gr-36-ss26"
   },
   {
@@ -154,7 +167,7 @@
    "img2": "https://images1.vinted.net/t/05_01f33_qBBF74wwUtK4Z5ichcvTUL9a/310x430/64289851.jpeg?s=d577eb76525e2fabe8523e7e4a1d921fa07379a8",
    "color": "#805637",
    "cond": "Sehr gut",
-   "favs": 1,
+   "favs": 2,
    "url": "https://www.vinted.de/items/11105710791-zara-oversize-blazer-zweireiher-mit-schulterpolstern-camel-braun-gr-s-nk27"
   },
   {
@@ -310,7 +323,7 @@
    "img2": "https://images1.vinted.net/t/06_01cae_71ZHFiv6J8d4DZVVsSNg7BDs/310x430/1c761fbc.jpeg?s=2109ca6668ea257f8ebd33853e4f6f9cb7073a3a",
    "color": "#706F6B",
    "cond": "Sehr gut",
-   "favs": 3,
+   "favs": 4,
    "url": "https://www.vinted.de/items/11058205327-maxco-minirock-faltenrock-hahnentritt-tweed-wollmix-grau-schwarz-gr-36-js129"
   },
   {
@@ -466,7 +479,7 @@
    "img2": "https://images1.vinted.net/t/01_0212f_ZijfZFQjDZjNZsmw7bRvFNAZ/310x430/60087a11.jpeg?s=2f5ac9a92229babc6daa21a28ef8426dad97c4d8",
    "color": "#8E9EAE",
    "cond": "Neu, mit Etikett",
-   "favs": 1,
+   "favs": 0,
    "url": "https://www.vinted.de/items/11014152184-maje-a-linien-minirock-mit-gurtel-hellblau-gr-m-lr154"
   },
   {
@@ -604,7 +617,7 @@
    "title": "Bomboogie Daunenmantel mit Fellkapuze Metallic-Taupe Gr. 3 / ALB05",
    "brand": "Bomboogie",
    "size": "M / 38 / 10",
-   "price": "80,00 €",
+   "price": "75,00 €",
    "img": "https://images1.vinted.net/t/06_02023_AchDF3fghdRXhquk1JtSdEy2/310x430/489729b0.jpeg?s=797cc9cee3bd450e957c871a2f7caec2dc87f514",
    "img2": "https://images1.vinted.net/t/01_01c25_N7AnCG6qooxtEdoQo12ESiSQ/310x430/fec684a1.jpeg?s=5cd5c7180e158b6393773b907a1d0c2eb8d93136",
    "color": "#857370",
@@ -700,7 +713,7 @@
    "img2": "https://images1.vinted.net/t/04_00f73_TNkqkhffm6hdvL1WBghct74r/310x430/b0ea941f.jpeg?s=ddfaa39c2b046b556106f5416bf349043754d2b1",
    "color": "#6D6B67",
    "cond": "Sehr gut",
-   "favs": 0,
+   "favs": 1,
    "url": "https://www.vinted.de/items/10978941975-burberry-london-gestreifter-strickpullover-schwarz-creme-gr-xs-js136"
   },
   {
@@ -808,19 +821,6 @@
    "url": "https://www.vinted.de/items/10978213445-missoni-crochet-umhangetasche-multicolor-mit-statement-kettenriemen-uni-lr98"
   },
   {
-   "id": 10950749836,
-   "title": "Moschino Cheap and Chic Blazer mit Blumenstickerei Schwarz Gr. M / LR176",
-   "brand": "Moschino",
-   "size": "M / 38 / 10",
-   "price": "149,00 €",
-   "img": "https://images1.vinted.net/t/06_00f43_EtvbZeZcveD9M7ccmYK95oYU/310x430/f0bfd5da.jpeg?s=12bc07967bcccba17cfe9935c8c37764a8bddd46",
-   "img2": "https://images1.vinted.net/t/04_024b5_wbdThicK2vMdM6T2cZaghKn4/310x430/b9f6be2d.jpeg?s=28ac58efc2ada8c71ccd294ff278dc3f09e99564",
-   "color": "#282625",
-   "cond": "Sehr gut",
-   "favs": 17,
-   "url": "https://www.vinted.de/items/10950749836-moschino-cheap-and-chic-blazer-mit-blumenstickerei-schwarz-gr-m-lr176"
-  },
-  {
    "id": 10950681620,
    "title": "Love Moschino Blazer mit Schurwolle, Bindegürtel und roter Stickerei Schwarz Gr. 36 / LR175",
    "brand": "Love Moschino",
@@ -908,7 +908,7 @@
    "img2": "https://images1.vinted.net/t/01_0211e_JX6CAAP8PnL6sfr7qsK1SzdH/310x430/e1c4f85a.jpeg?s=5a9e5b4c723392fcdb1db81c49034a9aa4582a62",
    "color": "#6B3737",
    "cond": "Sehr gut",
-   "favs": 15,
+   "favs": 17,
    "url": "https://www.vinted.de/items/10950240675-zara-woman-karierter-tweedblazer-mit-fransen-und-goldknopfen-im-tory-burch-stil-gr-m-lr168"
   },
   {
@@ -1016,24 +1016,11 @@
    "url": "https://www.vinted.de/items/10907194965-karo-kauer-oversize-blazer-longblazer-kariert-grauschwarzorange-gr-xs-tb10"
   },
   {
-   "id": 10907111493,
-   "title": "Gucci GG Marmont Matelassé Schultertasche Kettenriemen Schwarz Gold / EH12",
-   "brand": "Gucci",
-   "size": "",
-   "price": "799,00 €",
-   "img": "https://images1.vinted.net/t/03_00033_PBt5wVy32zov6iAEq38UogyE/310x430/ae15ce3a.jpeg?s=b891263557ec7b2e0a9b7be5e8ecb623fe3fe776",
-   "img2": "https://images1.vinted.net/t/02_003d8_e9317cYgVecqMenUQDnur3vN/310x430/5d1c8e82.jpeg?s=1b0c50357a6af689fd3ddeb985a11351af077d31",
-   "color": "#484C4E",
-   "cond": "Sehr gut",
-   "favs": 19,
-   "url": "https://www.vinted.de/items/10907111493-gucci-gg-marmont-matelasse-schultertasche-kettenriemen-schwarz-gold-eh12"
-  },
-  {
    "id": 10907076325,
    "title": "Burberry Vintage Y2K High Heel Ankle Boots Leder Schwarz mit Schnallen Plateau Gr. 39 / LR123",
    "brand": "Burberry",
    "size": "39",
-   "price": "159,00 €",
+   "price": "129,00 €",
    "img": "https://images1.vinted.net/t/01_023ed_JwiEFEMJxAsVnxzzBT9SLY9m/310x430/a61a68f5.jpeg?s=6bf7a804fa3ff8c07ba2e91a06775e1dfbaf240c",
    "img2": "https://images1.vinted.net/t/04_01596_XUx22YXetqSGFXJqDrYqoWUR/310x430/238221b5.jpeg?s=0e1c2b9368f72731c898fb31b85b35071f3523da",
    "color": "#3B3C3E",
@@ -1120,6 +1107,19 @@
    "url": "https://www.vinted.de/items/10895667518-sportalm-steppjacke-mit-fellkapuze-und-gurtel-creme-gr-36-ss79"
   },
   {
+   "id": 10895199550,
+   "title": "Christian Dior Dioriviera Book Tote Shopper mit Toile-de-Jouy-Motiv Pink/Beige / SS77",
+   "brand": "Dior",
+   "size": "",
+   "price": "299,00 €",
+   "img": "https://images1.vinted.net/t/06_0091e_qU8csJx8WV2spskvhesk4GzQ/310x430/76438302.jpeg?s=a36428915c16a26e18de703c441a51e0209142f7",
+   "img2": "https://images1.vinted.net/t/06_000d1_wRnY6SevtRdpwf7EotY36bmg/310x430/66b524e9.jpeg?s=e168f9e2e0f5253ff569be1cee0f1049cffc1eaf",
+   "color": "#D99697",
+   "cond": "Neu, ohne Etikett",
+   "favs": 1,
+   "url": "https://www.vinted.de/items/10895199550-christian-dior-dioriviera-book-tote-shopper-mit-toile-de-jouy-motiv-pinkbeige-ss77"
+  },
+  {
    "id": 10865895154,
    "title": "See by Chloé Puppen-Schlüsselanhänger Schwarz / LR166",
    "brand": "See By Chloé",
@@ -1194,7 +1194,7 @@
    "img2": "https://images1.vinted.net/t/02_01966_jiLzQ9HYXwJUXQ5QWfdQP9dU/310x430/582ee23b.jpeg?s=24fedfda7d59c1c150781402cde5055dc3ccfcfc",
    "color": "#43423E",
    "cond": "Sehr gut",
-   "favs": 7,
+   "favs": 6,
    "url": "https://www.vinted.de/items/10825267827-celine-vintage-y2k-patent-boogie-bag-schwarz-lackleder-mit-kette-lr115"
   },
   {
@@ -1272,7 +1272,7 @@
    "img2": "https://images1.vinted.net/t/01_016d2_1HZjsQSiEL76AvsabVqzixYQ/310x430/25c4b482.jpeg?s=bdbf9b5ab4a0ac1240c004bb92c29a6ba64fab02",
    "color": "#5A524C",
    "cond": "Sehr gut",
-   "favs": 20,
+   "favs": 21,
    "url": "https://www.vinted.de/items/10800656664-christian-louboutin-leder-stiefeletten-high-heels-schwarz-gr-38-ss57"
   },
   {
@@ -1285,7 +1285,7 @@
    "img2": "https://images1.vinted.net/t/03_0133d_j9roiNsa63Y37tGXKsKFGK4e/310x430/f95c9ffc.jpeg?s=0af84d4fb12cb3b1c5d4e0146a8ce9934b8e043f",
    "color": "#A68B75",
    "cond": "Sehr gut",
-   "favs": 5,
+   "favs": 6,
    "url": "https://www.vinted.de/items/10800619338-fay-vintage-winterjacke-steppjacke-beige-gr-m-ss55"
   },
   {
@@ -1324,7 +1324,7 @@
    "img2": "https://images1.vinted.net/t/02_00109_YyQBR8vRgUvFmnzpTw2thUcG/310x430/adcb30b4.jpeg?s=ff5e420a47b7bfb50e41e3cdf0e18c46674ee43c",
    "color": "#2F2A29",
    "cond": "Sehr gut",
-   "favs": 0,
+   "favs": 1,
    "url": "https://www.vinted.de/items/10787410556-marc-cain-blazer-mit-seidenkleid-leo-print-silvester-weihnachtsoutfit-gr-40-ss50"
   },
   {

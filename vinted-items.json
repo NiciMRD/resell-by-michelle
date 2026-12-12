@@ -1,31 +1,109 @@
 {
- "updated": "2026-12-11 06:21",
+ "updated": "2026-12-12 06:10",
  "items": [
+  {
+   "id": 11177644490,
+   "title": "ZARA Bouclé-Tweedmantel Blazer Tory Burch Style mit Karomuster Schwarz/Weiß Gr. XS / TB05",
+   "brand": "Zara",
+   "size": "XS / 34 / 6",
+   "price": "25,00 €",
+   "img": "https://images1.vinted.net/t/06_00f24_kERYJJgvtVh5jUoiWFkRu4XC/310x430/26a4b15c.jpeg?s=78e36764526d4f314e7f062acf4d1bd81de2e538",
+   "img2": "https://images1.vinted.net/t/05_002d7_nyEvHZ34NahFvcCpUh7VXCPE/310x430/3af5ecc0.jpeg?s=6d02fe5600b6f778542cf8e6aa0b90b8df9036c0",
+   "color": "#6A6863",
+   "cond": "Sehr gut",
+   "favs": 0,
+   "url": "https://www.vinted.de/items/11177644490-zara-boucle-tweedmantel-blazer-tory-burch-style-mit-karomuster-schwarzweiss-gr-xs-tb05"
+  },
+  {
+   "id": 11177550665,
+   "title": "Karo Kauer Oversize Blazer Longblazer kariert Grau/Schwarz/Orange Gr. XS / TB10",
+   "brand": "Damart",
+   "size": "XS / 34 / 6",
+   "price": "40,00 €",
+   "img": "https://images1.vinted.net/t/06_024fd_RNRxqBkkSDXZSiy63fyJivt9/310x430/5c874d9f.jpeg?s=eedc9b66fa884aae97885477b56ae3e493ab187a",
+   "img2": "https://images1.vinted.net/t/06_01022_EJcCGiDzPWhVSCwwLS6YnX1o/310x430/cabbf219.jpeg?s=a2627fe067605662b859c65ea43e99ca8e6f2f32",
+   "color": "#7B5E52",
+   "cond": "Sehr gut",
+   "favs": 1,
+   "url": "https://www.vinted.de/items/11177550665-karo-kauer-oversize-blazer-longblazer-kariert-grauschwarzorange-gr-xs-tb10"
+  },
+  {
+   "id": 11177265961,
+   "title": "TOD'S Wildleder Stiefeletten mit Nieten und Blockabsatz Schwarz Gr. 36 / JS162",
+   "brand": "Tod's",
+   "size": "36",
+   "price": "199,00 €",
+   "img": "https://images1.vinted.net/t/01_0091f_zM3GSSrmoEA74RACtLGrX7CH/310x430/b7a6647a.jpeg?s=34712624317d5c03a4234c28b778bafbbebde748",
+   "img2": "https://images1.vinted.net/t/06_009fb_9vRMMPR8E2QjCyZNYX1zdU5R/310x430/6c9b9236.jpeg?s=b84240d6a3d4d5e1b58ee3ef787b0e3157ecfafd",
+   "color": "#63472E",
+   "cond": "Neu, mit Etikett",
+   "favs": 0,
+   "url": "https://www.vinted.de/items/11177265961-tods-wildleder-stiefeletten-mit-nieten-und-blockabsatz-schwarz-gr-36-js162"
+  },
+  {
+   "id": 11177202391,
+   "title": "Patrizia Pepe Lederjacke Steppjacke mit Fellkragen Kapuze Schwarz Gr. 34 / JS121",
+   "brand": "Patrizia Pepe",
+   "size": "XS / 34 / 6",
+   "price": "79,00 €",
+   "img": "https://images1.vinted.net/t/01_018ba_iwNAKoBR476FrAxC61CoEk8p/310x430/e750596e.jpeg?s=3ccbdb3d7b093e564cd4b173ad1b4f6493420e5b",
+   "img2": "https://images1.vinted.net/t/05_00421_vXhGPqPxnb8QpnNxgaPBtzhV/310x430/43b1e9ed.jpeg?s=f9a561b7721312bd019d97ef3e7fccd6fe1392e0",
+   "color": "#27292B",
+   "cond": "Sehr gut",
+   "favs": 3,
+   "url": "https://www.vinted.de/items/11177202391-patrizia-pepe-lederjacke-steppjacke-mit-fellkragen-kapuze-schwarz-gr-34-js121"
+  },
+  {
+   "id": 11177134980,
+   "title": "Napapijri Utility-Hemd Braun Gr. XL/ FS12",
+   "brand": "Napapijri",
+   "size": "XL",
+   "price": "25,00 €",
+   "img": "https://images1.vinted.net/t/05_01409_jnE4WqZmAYu9cmE2GV1H5UnN/310x430/2532bad0.jpeg?s=50095c49947bd5eb94d6b4d95b7a33d1874ced78",
+   "img2": "https://images1.vinted.net/t/01_002eb_hwbgv3JL31g89crELzQy6ufV/310x430/e0b63508.jpeg?s=dd9a8d924635428a76fc7993ece31ee762353bc6",
+   "color": "#7C583B",
+   "cond": "Sehr gut",
+   "favs": 0,
+   "url": "https://www.vinted.de/items/11177134980-napapijri-utility-hemd-braun-gr-xl-fs12"
+  },
+  {
+   "id": 11174230597,
+   "title": "Naketano Winterparka in Olivgrün mit Leo-Kapuze Gr. M / SA30",
+   "brand": "Naketano",
+   "size": "M / 38 / 10",
+   "price": "59,00 €",
+   "img": "https://images1.vinted.net/t/01_014a4_FsVfE57tG6REBRkTj5n6Ub3A/310x430/093e7fd4.jpeg?s=36f4756fcaa42b9b7c3b88458d3eb566c025de9e",
+   "img2": "https://images1.vinted.net/t/03_025f4_JYfvQRhevmmxn3iAbMcTHuT9/310x430/ef648626.jpeg?s=643d9c95670f411877bebf2cf9eb20e68991dedd",
+   "color": "#656257",
+   "cond": "Sehr gut",
+   "favs": 0,
+   "url": "https://www.vinted.de/items/11174230597-naketano-winterparka-in-olivgrun-mit-leo-kapuze-gr-m-sa30"
+  },
+  {
+   "id": 11173980984,
+   "title": "GUESS Weste Leo-Cardigan in Beige Schwarz Gr. M / SA29",
+   "brand": "GUESS",
+   "size": "M / 38 / 10",
+   "price": "45,00 €",
+   "img": "https://images1.vinted.net/t/01_006de_87AogrWPgieZvs9ThixwsdUT/310x430/10c3212a.jpeg?s=5f9322cbe9582f99c7c34f34f269a35eeb1c5609",
+   "img2": "https://images1.vinted.net/t/04_014b6_2H43QHRpc2Gcj2R7BD7hGnuu/310x430/fa9678bb.jpeg?s=014530ed7bcef675882c6b051c5147cf509f6639",
+   "color": "#635B58",
+   "cond": "Sehr gut",
+   "favs": 1,
+   "url": "https://www.vinted.de/items/11173980984-guess-weste-leo-cardigan-in-beige-schwarz-gr-m-sa29"
+  },
   {
    "id": 11161298501,
    "title": "Burberry Vintage Y2K High Heel Ankle Boots Leder Schwarz mit Schnallen Plateau Gr. 39 / LR123",
    "brand": "Burberry",
    "size": "39",
-   "price": "99,00 €",
+   "price": "90,00 €",
    "img": "https://images1.vinted.net/t/01_0025d_KK2rzCB6eLVyE2TqzeJJXAXU/310x430/4be18b76.jpeg?s=b1b29c3400db80ca5e5262b08f335e2036014b66",
    "img2": "https://images1.vinted.net/t/01_0090f_EBKxPFKAoejaRZZfXmvykVvR/310x430/97158438.jpeg?s=4bce165b78c29afd19354b023c78ee7c00feee88",
    "color": "#3B3C3E",
    "cond": "Sehr gut",
-   "favs": 59,
+   "favs": 119,
    "url": "https://www.vinted.de/items/11161298501-burberry-vintage-y2k-high-heel-ankle-boots-leder-schwarz-mit-schnallen-plateau-gr-39-lr123"
-  },
-  {
-   "id": 11161063956,
-   "title": "Burberry London gestreifter Strickpullover Schwarz Creme Gr. XS / JS136",
-   "brand": "Burberry",
-   "size": "XS / 34 / 6",
-   "price": "64,00 €",
-   "img": "https://images1.vinted.net/t/04_010b7_5FSUariqV75SUGPYLoCUfusu/310x430/6a14e162.jpeg?s=9ead01c29db666e1000c9000f8ff4e87b7b90491",
-   "img2": "https://images1.vinted.net/t/03_01aa9_dyGKDZotBBQUxCBv5Czj5psT/310x430/02c00a54.jpeg?s=01ca5181d5d26c9083139d147c6b766fd42abf9d",
-   "color": "#6D6B67",
-   "cond": "Sehr gut",
-   "favs": 3,
-   "url": "https://www.vinted.de/items/11161063956-burberry-london-gestreifter-strickpullover-schwarz-creme-gr-xs-js136"
   },
   {
    "id": 11161057848,
@@ -37,21 +115,86 @@
    "img2": "https://images1.vinted.net/t/05_021a0_asxvNpWxTCArTxU3wSNSvLXy/310x430/82e01286.jpeg?s=f9e7bb0bdbb74898f4d2c249d29178d0f7a8c0e1",
    "color": "#3E393D",
    "cond": "Neu, ohne Etikett",
-   "favs": 1,
+   "favs": 2,
    "url": "https://www.vinted.de/items/11161057848-prada-milano-daunenjacke-dunkelgrau-gr-34-lb16"
   },
   {
-   "id": 11160964521,
-   "title": "Mrs & Hugs Kaschmir-Strickjacke Taupe Gr. XS / LR136",
-   "brand": "Mrs & Hugs",
+   "id": 11161037094,
+   "title": "UGG Australia Schnür-Gummistiefel mit Schnallen Schwarz Hunter Gr. 37 / SS66",
+   "brand": "UGG",
+   "size": "37",
+   "price": "99,00 €",
+   "img": "https://images1.vinted.net/t/06_002b1_8Ar8LQoVUZ7wpyB5QrSbshks/310x430/fc28068e.jpeg?s=3d29ad3532292f0804c19c3d086cf1631f00768d",
+   "img2": "https://images1.vinted.net/t/01_00e7e_j5iwV7Vi1oANdGU53pGzenAD/310x430/4140f295.jpeg?s=08b54d4d564253447e7f028a5a93ce43ec3e6a46",
+   "color": "#333334",
+   "cond": "Neu, mit Etikett",
+   "favs": 8,
+   "url": "https://www.vinted.de/items/11161037094-ugg-australia-schnur-gummistiefel-mit-schnallen-schwarz-hunter-gr-37-ss66"
+  },
+  {
+   "id": 11161025321,
+   "title": "D&G Dolce & Gabbana gestreiftes Langarmshirt Weiß Dunkelblau Gr. 34 / JS142",
+   "brand": "Dolce & Gabbana",
    "size": "XS / 34 / 6",
-   "price": "55,00 €",
-   "img": "https://images1.vinted.net/t/02_019bc_k4qxmu9w7e4WQjwsSWQ7Rmhe/310x430/d2487327.jpeg?s=61c1410ad13e1d51faf17c2c60ed4a061ca80622",
-   "img2": "https://images1.vinted.net/t/06_01cf4_uGs6EwskcwgBK6zxuLhvyQk4/310x430/512af90f.jpeg?s=3f982c7ad253a40b4b5be82c414bc4f971be9eb7",
-   "color": "#8E8375",
+   "price": "89,00 €",
+   "img": "https://images1.vinted.net/t/01_01c79_Tps5k9r9j9jpW2xXYMsNTHyn/310x430/027bbb4c.jpeg?s=d8c175c0c7e407ccb66eb1c723e03bc4edd26cc1",
+   "img2": "https://images1.vinted.net/t/05_001bd_9oUSHnKgTs5dzAExExPG4evo/310x430/befb581c.jpeg?s=e35ab37b9cd2d642bc9f91c55ddb0ebf73273cd9",
+   "color": "#919093",
+   "cond": "Neu, mit Etikett",
+   "favs": 0,
+   "url": "https://www.vinted.de/items/11161025321-dg-dolce-gabbana-gestreiftes-langarmshirt-weiss-dunkelblau-gr-34-js142"
+  },
+  {
+   "id": 11161000806,
+   "title": "ETRO Milano Kaschmir Longsleeve Rippstrickpullover Dunkelblau Gr. 34 / JS137",
+   "brand": "Etro",
+   "size": "XS / 34 / 6",
+   "price": "89,00 €",
+   "img": "https://images1.vinted.net/t/04_00512_SkrQNzYUWnXTRMEHQHaxPu1S/310x430/0d38d39d.jpeg?s=f31b14ad6e52a90a6763153a84645239d0f85589",
+   "img2": "https://images1.vinted.net/t/04_01685_UtYZtr3B7LG5R1u2CaWRyxGb/310x430/658fd48b.jpeg?s=4c7976cc530ecfe66e6cfa77cb7addcdf6701a66",
+   "color": "#2A3449",
+   "cond": "Neu, mit Etikett",
+   "favs": 3,
+   "url": "https://www.vinted.de/items/11161000806-etro-milano-kaschmir-longsleeve-rippstrickpullover-dunkelblau-gr-34-js137"
+  },
+  {
+   "id": 11160982172,
+   "title": "Dsquared2 schwarzes Sweatshirt Pullover mit weißem Logo-Print Gr. S / VJG02",
+   "brand": "Dsquared2",
+   "size": "S",
+   "price": "49,00 €",
+   "img": "https://images1.vinted.net/t/05_01b96_CCxVkX7YLt6wcAe7PMHXQRcG/310x430/dc117581.jpeg?s=139dd419972fc96e3a4d20e91f00bcf0a7c2bf13",
+   "img2": "https://images1.vinted.net/t/01_01ef6_FUVj6zYs4X6Jv4cdmVoDQV6h/310x430/bbac41b0.jpeg?s=dddf30a970a76b2241265dc02339888fab52f4b3",
+   "color": "#2F2E2F",
    "cond": "Sehr gut",
-   "favs": 31,
-   "url": "https://www.vinted.de/items/11160964521-mrs-hugs-kaschmir-strickjacke-taupe-gr-xs-lr136"
+   "favs": 2,
+   "url": "https://www.vinted.de/items/11160982172-dsquared2-schwarzes-sweatshirt-pullover-mit-weissem-logo-print-gr-s-vjg02"
+  },
+  {
+   "id": 11160956016,
+   "title": "Kenzo Paris schwarzes Sweatshirt mit weißem Schriftzug Gr. S / VJG22",
+   "brand": "Kenzo",
+   "size": "S",
+   "price": "49,00 €",
+   "img": "https://images1.vinted.net/t/03_011b3_Boup6v7yGft8XRJnFc2Fa4Rm/310x430/c56f0a08.jpeg?s=590c53eddf13a3d97c8ae7295829c16bc8a9f69c",
+   "img2": "https://images1.vinted.net/t/03_0165c_sGBzUtB5bF8ZUe2JmyDthnv5/310x430/744f89af.jpeg?s=5ac1c5223d5a454eab320325280a04ac2df65857",
+   "color": "#393939",
+   "cond": "Sehr gut",
+   "favs": 0,
+   "url": "https://www.vinted.de/items/11160956016-kenzo-paris-schwarzes-sweatshirt-mit-weissem-schriftzug-gr-s-vjg22"
+  },
+  {
+   "id": 11160935897,
+   "title": "Ralph Lauren Sport Baumwoll-Strickpullover Dunkelblau Gr. S / LM07",
+   "brand": "Ralph Lauren",
+   "size": "S / 36 / 8",
+   "price": "46,00 €",
+   "img": "https://images1.vinted.net/t/03_00254_Wh2pX4NggbL8BkFeKQhvDzZC/310x430/e3bc312e.jpeg?s=d37ac52d3cb6891e639948cbfb2792153de1c9d8",
+   "img2": "https://images1.vinted.net/t/01_01fd5_VuTa7MwyJW2YS82wQUdjKXFD/310x430/736b4e6e.jpeg?s=d896d1ed420d9467eb49cc2d1eff7c26749bb89b",
+   "color": "#26293C",
+   "cond": "Sehr gut",
+   "favs": 1,
+   "url": "https://www.vinted.de/items/11160935897-ralph-lauren-sport-baumwoll-strickpullover-dunkelblau-gr-s-lm07"
   },
   {
    "id": 11156148186,
@@ -71,7 +214,7 @@
    "title": "MAX&Co. Strickjacke Cardigan Gr. XS / JS152",
    "brand": "MAX&Co.",
    "size": "XS / 34 / 6",
-   "price": "44,00 €",
+   "price": "35,00 €",
    "img": "https://images1.vinted.net/t/06_00ce7_CzZMAk6vS3MtZiRfDuustrEd/310x430/8b2ba745.jpeg?s=d9e3c71c12c40dcbdacf333e88e8b0ac30550025",
    "img2": "https://images1.vinted.net/t/01_01da3_7ugkjxuBVAQjnRdVCXFq15q4/310x430/41334882.jpeg?s=d413722bcefe166b2de5021d64afab6dc89c4cec",
    "color": "#413C35",
@@ -210,32 +353,6 @@
    "url": "https://www.vinted.de/items/11105744757-zara-boucle-tweedmantel-mit-karomuster-schwarzweiss-gr-xs-tb05"
   },
   {
-   "id": 11105721228,
-   "title": "Michael Kors Tweedjacke mit Pailletten Silvesteroutfit Gold/Braun Gr. 36 / SS26",
-   "brand": "Michael Kors",
-   "size": "S / 36 / 8",
-   "price": "49,00 €",
-   "img": "https://images1.vinted.net/t/03_002fa_FBbKSLLRTAHSqPWXMyDo1d7h/310x430/fcc72e8f.jpeg?s=1638d2935f742b59a9d4d0987d5864285cb78849",
-   "img2": "https://images1.vinted.net/t/03_01eb4_wXUPVumsx8rybGFk66v66dNB/310x430/05f61b85.jpeg?s=e680571ac0643a745c4223f16a72c846ff0c023e",
-   "color": "#88623C",
-   "cond": "Sehr gut",
-   "favs": 20,
-   "url": "https://www.vinted.de/items/11105721228-michael-kors-tweedjacke-mit-pailletten-silvesteroutfit-goldbraun-gr-36-ss26"
-  },
-  {
-   "id": 11105710791,
-   "title": "ZARA Oversize Blazer Zweireiher mit Schulterpolstern Camel Braun Gr. S / NK27",
-   "brand": "Zara",
-   "size": "S / 36 / 8",
-   "price": "17,00 €",
-   "img": "https://images1.vinted.net/t/03_0106e_coS56SffKRPtmEafok8k7LBd/310x430/76de70a6.jpeg?s=cf4700bbbc629d85b1334ccc8a121ffbe3ef8314",
-   "img2": "https://images1.vinted.net/t/05_01f33_qBBF74wwUtK4Z5ichcvTUL9a/310x430/64289851.jpeg?s=d577eb76525e2fabe8523e7e4a1d921fa07379a8",
-   "color": "#805637",
-   "cond": "Sehr gut",
-   "favs": 2,
-   "url": "https://www.vinted.de/items/11105710791-zara-oversize-blazer-zweireiher-mit-schulterpolstern-camel-braun-gr-s-nk27"
-  },
-  {
    "id": 11058428194,
    "title": "M Missoni Steppjacke mit Strickärmeln Beige Gr. 36 / SS28",
    "brand": "Missoni",
@@ -271,7 +388,7 @@
    "img2": "https://images1.vinted.net/t/02_002d7_LoHch5gyJGBGDrznGPiDWmKD/310x430/1d17c849.jpeg?s=0af0a81fa371db50adb9f67878842e79a4c69d83",
    "color": "#93775E",
    "cond": "Sehr gut",
-   "favs": 5,
+   "favs": 4,
    "url": "https://www.vinted.de/items/11058385952-burberry-xxl-tuch-schal-vintage-check-beigegrun-lr152"
   },
   {
@@ -388,7 +505,7 @@
    "img2": "https://images1.vinted.net/t/01_0116b_n3KBQcHMdfLqr4tqJ5XF4K5o/310x430/9ae87eba.jpeg?s=2e190ebee74ace451eb2a154b503fd268d254a67",
    "color": "#AF1310",
    "cond": "Sehr gut",
-   "favs": 1,
+   "favs": 3,
    "url": "https://www.vinted.de/items/11050680503-patrizia-pepe-seidenstrickpullover-rostrot-gr-s-js138"
   },
   {
@@ -416,19 +533,6 @@
    "cond": "Sehr gut",
    "favs": 3,
    "url": "https://www.vinted.de/items/11050606819-marc-cain-cape-mit-fransen-beige-gr-40-ss32"
-  },
-  {
-   "id": 11050504858,
-   "title": "Colourful Rebel Teddy-Fleeceweste mit REBEL-Schriftzug Beige Gr. S",
-   "brand": "Colourful Rebel",
-   "size": "S / 36 / 8",
-   "price": "31,00 €",
-   "img": "https://images1.vinted.net/t/01_00f89_LhybSwXiGVCrHp5oQKCRVvdi/310x430/2a2c3528.jpeg?s=e218d9663feef171f36f9b454804585ba100f3ba",
-   "img2": "https://images1.vinted.net/t/04_00d29_krYkgk2gop5Q88pVXzi3Zbb2/310x430/a4b5166c.jpeg?s=a2bb44916e58b43216776cabe69e3941445679e5",
-   "color": "#C8AF95",
-   "cond": "Sehr gut",
-   "favs": 10,
-   "url": "https://www.vinted.de/items/11050504858-colourful-rebel-teddy-fleeceweste-mit-rebel-schriftzug-beige-gr-s"
   },
   {
    "id": 11030890935,
@@ -479,7 +583,7 @@
    "img2": "https://images1.vinted.net/t/05_00378_hU3YGb3kHi6Fed1GujDoaMKE/310x430/f2c08ef7.jpeg?s=0e315427cf1e30832023117baa383dedb7878b30",
    "color": "#7E5F40",
    "cond": "Sehr gut",
-   "favs": 16,
+   "favs": 17,
    "url": "https://www.vinted.de/items/11014085261-gucci-gg-marmont-ledergurtel-schwarz-mit-goldener-schnalle-alb24"
   },
   {
@@ -492,7 +596,7 @@
    "img2": "https://images1.vinted.net/t/02_00f85_f8zNfux8RUcV7GveYuzcGFfS/310x430/6bcd9a9c.jpeg?s=09be34d33ca1c7c85e8c3a4657671e4224542854",
    "color": "#BEB9B1",
    "cond": "Sehr gut",
-   "favs": 7,
+   "favs": 8,
    "url": "https://www.vinted.de/items/11014056523-jet-set-skianzug-2-teilig-mit-camouflage-muster-beigegrau-gr-152-ss76"
   },
   {
@@ -518,7 +622,7 @@
    "img2": "https://images1.vinted.net/t/04_00577_sX8xn6Y3Ly8ByM6oFX2KgNVP/310x430/85f8a120.jpeg?s=a815a4fe71fe16461112f0a9c3b7d2c460020022",
    "color": "#4C4A49",
    "cond": "Neu, mit Etikett",
-   "favs": 16,
+   "favs": 17,
    "url": "https://www.vinted.de/items/11013694798-zara-2er-set-strickjacken-mit-zopfmuster-und-schmuckknopfen-cremeschwarz-gr-m-lm11"
   },
   {
@@ -786,12 +890,12 @@
    "title": "Folobe Kunstfellweste Dunkelgrün Gr. S / ALB06",
    "brand": "",
    "size": "S / 36 / 8",
-   "price": "39,00 €",
+   "price": "30,00 €",
    "img": "https://images1.vinted.net/t/04_00b0f_hxCRRCXVR2xn9fqH1aqpWPxM/310x430/3ca2e7b9.jpeg?s=3c2b24ed9da2bb64e602ad133fda6d1932ee600c",
    "img2": "https://images1.vinted.net/t/01_01831_9n4JhaSbxZSD5ewxdoZUL1ny/310x430/80a36c51.jpeg?s=c8f5d68408cff5a4cdc9a2e78a1fb9a132795808",
    "color": "#253D40",
    "cond": "Sehr gut",
-   "favs": 5,
+   "favs": 6,
    "url": "https://www.vinted.de/items/10918350944-folobe-kunstfellweste-dunkelgrun-gr-s-alb06"
   },
   {
@@ -806,19 +910,6 @@
    "cond": "Sehr gut",
    "favs": 0,
    "url": "https://www.vinted.de/items/10907255543-tensione-in-mohair-rollkragenpullover-gestreift-beigeschwarz-gr-s-m-ss02"
-  },
-  {
-   "id": 10907194965,
-   "title": "Karo Kauer Oversize Blazer Longblazer kariert Grau/Schwarz/Orange Gr. XS / TB10",
-   "brand": "Karo Kauer",
-   "size": "XS / 34 / 6",
-   "price": "44,00 €",
-   "img": "https://images1.vinted.net/t/06_0155f_ySh1vWQRSTt7aD94H9hyy68V/310x430/b2912de7.jpeg?s=0d4e5dd8767d87caea3737e3e8e40e593f16aaf0",
-   "img2": "https://images1.vinted.net/t/01_012eb_BQR6mM8rAVcN6jYAN7HWk1pC/310x430/27474ca1.jpeg?s=4e5bda983d2477b3764324dd670f9f3e226fe1a3",
-   "color": "#7B5E52",
-   "cond": "Sehr gut",
-   "favs": 4,
-   "url": "https://www.vinted.de/items/10907194965-karo-kauer-oversize-blazer-longblazer-kariert-grauschwarzorange-gr-xs-tb10"
   },
   {
    "id": 10896215896,
@@ -895,7 +986,7 @@
    "img2": "https://images1.vinted.net/t/06_000d1_wRnY6SevtRdpwf7EotY36bmg/310x430/66b524e9.jpeg?s=e168f9e2e0f5253ff569be1cee0f1049cffc1eaf",
    "color": "#D99697",
    "cond": "Neu, ohne Etikett",
-   "favs": 1,
+   "favs": 2,
    "url": "https://www.vinted.de/items/10895199550-christian-dior-dioriviera-book-tote-shopper-mit-toile-de-jouy-motiv-pinkbeige-ss77"
   },
   {
@@ -910,19 +1001,6 @@
    "cond": "Neu, mit Etikett",
    "favs": 4,
    "url": "https://www.vinted.de/items/10865895154-see-by-chloe-puppen-schlusselanhanger-schwarz-lr166"
-  },
-  {
-   "id": 10836931292,
-   "title": "Napapijri Utility-Hemd Braun Gr. XL/ FS12",
-   "brand": "Napapijri",
-   "size": "XL",
-   "price": "35,00 €",
-   "img": "https://images1.vinted.net/t/01_001f7_ePDe7KzzFnCUQ7BqGMsFT4gj/310x430/2f03881e.jpeg?s=8f399a19a558407202ac89d22b47c59994105ab5",
-   "img2": "https://images1.vinted.net/t/02_0032c_2gUARBKVukC85TunszNkf8No/310x430/bb95a75c.jpeg?s=e6ed6a90c85635581766245f2881649e5093d4de",
-   "color": "#7C583B",
-   "cond": "Sehr gut",
-   "favs": 0,
-   "url": "https://www.vinted.de/items/10836931292-napapijri-utility-hemd-braun-gr-xl-fs12"
   },
   {
    "id": 10836629562,
@@ -1025,7 +1103,7 @@
    "img2": "https://images1.vinted.net/t/01_016d2_1HZjsQSiEL76AvsabVqzixYQ/310x430/25c4b482.jpeg?s=bdbf9b5ab4a0ac1240c004bb92c29a6ba64fab02",
    "color": "#5A524C",
    "cond": "Sehr gut",
-   "favs": 24,
+   "favs": 27,
    "url": "https://www.vinted.de/items/10800656664-christian-louboutin-leder-stiefeletten-high-heels-schwarz-gr-38-ss57"
   },
   {
@@ -1142,7 +1220,7 @@
    "img2": "https://images1.vinted.net/t/04_016b4_PPiUvp43dut9m854SxthSqrE/310x430/2a5f9be2.jpeg?s=3678fe59b0b9c298c97adea8335e7f967231b23d",
    "color": "#595655",
    "cond": "Sehr gut",
-   "favs": 12,
+   "favs": 13,
    "url": "https://www.vinted.de/items/10775524896-celine-lederstiefel-schwarz-mit-goldenen-schnallen-gr-38-lr156"
   },
   {
@@ -1157,19 +1235,6 @@
    "cond": "Sehr gut",
    "favs": 3,
    "url": "https://www.vinted.de/items/10766728174-christian-dior-seidentuch-mit-floralem-muster-schwarzbunt-lr153"
-  },
-  {
-   "id": 10766070613,
-   "title": "Zara oversized Blazer taillierter Blazer Korallrot Gr. M / LR149",
-   "brand": "Zara",
-   "size": "M / 38 / 10",
-   "price": "25,00 €",
-   "img": "https://images1.vinted.net/t/02_00693_Jxg6Yc3pDTuke6ktYzqMZjK1/310x430/3c280217.jpeg?s=848a5c623afb365126034bbb15c0c5376b50f863",
-   "img2": "https://images1.vinted.net/t/06_004f4_pMfFAVvvcjkS5F9eKf9mLaxc/310x430/2c333661.jpeg?s=9fe82b2990ff24de95e484882e4adec32bc864e1",
-   "color": "#D4210B",
-   "cond": "Sehr gut",
-   "favs": 4,
-   "url": "https://www.vinted.de/items/10766070613-zara-oversized-blazer-taillierter-blazer-korallrot-gr-m-lr149"
   },
   {
    "id": 10765972546,
@@ -1350,7 +1415,7 @@
    "img2": "https://images1.vinted.net/t/01_01da4_yVKctCa4hSTZ98r3wdLvAfk2/310x430/d059a90c.jpeg?s=d554eafb02f90aa9f4140eca1ceb703f540731b9",
    "color": "#C3B1BC",
    "cond": "Sehr gut",
-   "favs": 3,
+   "favs": 4,
    "url": "https://www.vinted.de/items/10713601509-sandro-paris-bluse-mit-sternenmuster-blaurot-gr-s-ss29"
   },
   {
@@ -1432,19 +1497,6 @@
    "url": "https://www.vinted.de/items/10653083324-karo-kauer-oversized-poloshirt-mit-nadelstreifen-cologne-stickerei-schwarz-gr-xs-tb12"
   },
   {
-   "id": 10649316072,
-   "title": "Oakley Sonnenbrille Skibrille Snowboardbrille Sportbrille Braun mit getönten Gläsern / FS21",
-   "brand": "Oakley",
-   "size": "",
-   "price": "59,00 €",
-   "img": "https://images1.vinted.net/t/06_01451_awmtShNyhybKHCXfK9x2Ez1J/310x430/c4105edb.jpeg?s=cba990c94b6da9be49434991dbd60e3d2c7b6312",
-   "img2": "https://images1.vinted.net/t/02_02696_UJdUH63H7T8PGTR2P5GCxavj/310x430/eb021c02.jpeg?s=41ba933abe36e6e3410bf5ba8d966c82dbd7d85e",
-   "color": "#8A705C",
-   "cond": "Sehr gut",
-   "favs": 4,
-   "url": "https://www.vinted.de/items/10649316072-oakley-sonnenbrille-skibrille-snowboardbrille-sportbrille-braun-mit-getonten-glasern-fs21"
-  },
-  {
    "id": 10647894643,
    "title": "Isabel Marant Brent Hiking-Boots Leder Schwarz Gr. 36 / JS160",
    "brand": "Isabel Marant",
@@ -1454,7 +1506,7 @@
    "img2": "https://images1.vinted.net/t/05_01600_D3WkmbpCSMqkpSm33HcLDwbN/310x430/0b29f447.jpeg?s=8daeb4d23336c47511c7351ea24da37a96a186d0",
    "color": "#343433",
    "cond": "Neu, mit Etikett",
-   "favs": 4,
+   "favs": 5,
    "url": "https://www.vinted.de/items/10647894643-isabel-marant-brent-hiking-boots-leder-schwarz-gr-36-js160"
   },
   {
@@ -1475,7 +1527,7 @@
    "title": "TOD'S Wildleder Stiefeletten mit Nieten und Blockabsatz Schwarz Gr. 36 / JS162",
    "brand": "Tod's",
    "size": "36",
-   "price": "249,00 €",
+   "price": "199,00 €",
    "img": "https://images1.vinted.net/t/04_00f79_ESu53VzVqiFtNGGqR7N3gfrD/310x430/e1fdc16b.jpeg?s=e5cb208c179c080a0c9616d2a6880f24f4195596",
    "img2": "https://images1.vinted.net/t/06_00984_5oG4MXgJoJhqcS91vi7fQwPQ/310x430/1ed65bab.jpeg?s=ab3caede264a7e316c52d7462bc95b528667679e",
    "color": "#63462E",
@@ -1536,19 +1588,6 @@
    "url": "https://www.vinted.de/items/10635721449-michael-kors-zopfstrickpullover-cold-shoulder-creme-gr-xxs-js150"
   },
   {
-   "id": 10635509449,
-   "title": "Self-Portrait Spitzenkleid mit Volants Dunkelblau Gr. 34 / JS143",
-   "brand": "Self-Portrait",
-   "size": "XS / 34 / 6",
-   "price": "189,00 €",
-   "img": "https://images1.vinted.net/t/04_022de_jNeUxcY7dRBvbCbYjW2ZNpMX/310x430/00a1c89c.jpeg?s=db42e9b96613dac2dfd65416ed4ffafc13ad9794",
-   "img2": "https://images1.vinted.net/t/01_01d7f_PM16iPMRHnwMgJcWjc13okta/310x430/0f04b31a.jpeg?s=ce761a2f6bf206133b67b89ca7aacd210ff263b3",
-   "color": "#24273A",
-   "cond": "Sehr gut",
-   "favs": 2,
-   "url": "https://www.vinted.de/items/10635509449-self-portrait-spitzenkleid-mit-volants-dunkelblau-gr-34-js143"
-  },
-  {
    "id": 10634607331,
    "title": "Diesel Vintage Clutch Umhängetasche Schwarz Silber Leder mit Kettenriemen / LR113",
    "brand": "Diesel",
@@ -1558,7 +1597,7 @@
    "img2": "https://images1.vinted.net/t/06_001c6_BqLkSVdgdTTQMmWV16HFMRTY/310x430/9eeef7ab.jpeg?s=212f06a10acaae6cb1b6959d8adf7cae8aeea295",
    "color": "#595856",
    "cond": "Sehr gut",
-   "favs": 51,
+   "favs": 52,
    "url": "https://www.vinted.de/items/10634607331-diesel-vintage-clutch-umhangetasche-schwarz-silber-leder-mit-kettenriemen-lr113"
   },
   {
@@ -1573,32 +1612,6 @@
    "cond": "Sehr gut",
    "favs": 2,
    "url": "https://www.vinted.de/items/10634584324-marc-cain-clutch-umhangetasche-metallic-rosegold-mit-kettenriemen-lr120"
-  },
-  {
-   "id": 10602021179,
-   "title": "Joseph Lound Comfort Wool Stoffhose Wollhose Schwarz Gr. 34 / JS1",
-   "brand": "Joseph",
-   "size": "XS / 34 / 6",
-   "price": "99,00 €",
-   "img": "https://images1.vinted.net/t/04_00494_Mq4Kj6Gkkf4FcXGKoe1tBxLf/310x430/dc40ac9b.jpeg?s=ac087081f75b926c1218d9aeae91ee288648bcb0",
-   "img2": "https://images1.vinted.net/t/04_021a0_osuxxs9KETvAPfe8iuDVsFNE/310x430/fa1e339f.jpeg?s=80f81ca2b2ea3f32c3485456f17b84c1cb7ae6b4",
-   "color": "#31302F",
-   "cond": "Neu, mit Etikett",
-   "favs": 7,
-   "url": "https://www.vinted.de/items/10602021179-joseph-lound-comfort-wool-stoffhose-wollhose-schwarz-gr-34-js1"
-  },
-  {
-   "id": 10595512644,
-   "title": "Patrizia Pepe Lederjacke Steppjacke mit Fellkragen Kapuze Schwarz Gr. 34 / JS121",
-   "brand": "Patrizia Pepe",
-   "size": "XS / 34 / 6",
-   "price": "89,00 €",
-   "img": "https://images1.vinted.net/t/02_0026b_HFaziaWeXRSCp7vxjTmRZZAu/310x430/fec37ce5.jpeg?s=4c5d3442521caa401360849753af51baa0767b67",
-   "img2": "https://images1.vinted.net/t/04_02608_NHkLCTkXBwsxrBBDVDbTWDJH/310x430/bf8950a0.jpeg?s=43cff34f890151056aff2a9074cc5a52a9bff19a",
-   "color": "#28282B",
-   "cond": "Sehr gut",
-   "favs": 18,
-   "url": "https://www.vinted.de/items/10595512644-patrizia-pepe-lederjacke-steppjacke-mit-fellkragen-kapuze-schwarz-gr-34-js121"
   }
  ]
 }
